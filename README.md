@@ -28,7 +28,9 @@ An end-to-end analysis of **10.8 million newly registered passenger cars in the 
 
 ## Dashboard
 
-Screenshots are in `images/`.
+![Overview page](images/01_overview.png)
+![Manufacturers page](images/02_manufacturers.png)
+![Weight vs CO2 page](images/03_weight_vs_co2.png)
 
 - **Overview:** total new cars, electric share, powertrain split, electric share by country.
 - **Manufacturers:** average CO2 per car and powertrain mix (100% stacked) by manufacturer.
