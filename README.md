@@ -65,7 +65,7 @@ An end-to-end analysis of **10.8 million newly registered passenger cars in the 
 
 1. Install PostgreSQL and create a database.
 2. Download the EEA 2025 provisional CSV into `data/data.csv`.
-3. Run `sql/01` to `sql/06` in order in pgAdmin (import the CSV after step 01 with header on and escape character `"`).
+3. Run `sql/01` to `sql/07` in order in pgAdmin (import the CSV after step 01 with header on and escape character `"`).
 4. Open `powerbi/co2-cars-analysis.pbix` and point the PostgreSQL connection to your database.
 
 ## Next steps
